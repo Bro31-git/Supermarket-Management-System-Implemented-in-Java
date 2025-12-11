@@ -1,4 +1,5 @@
 //import java.util.ArrayList;
+//This was a very crazy project
 import java.util.*;
 public class Inventory {
 
